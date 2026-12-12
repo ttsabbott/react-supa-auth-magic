@@ -13,4 +13,4 @@ Supabase is an open-source alternative to Firebase. It provides a set of tools f
 
 Tech used: React, Supabase Auth, MagicLink
 
-Last Updated: 2026-11-14
+Last Updated: 2026-12-12
